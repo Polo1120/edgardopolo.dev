@@ -18,7 +18,7 @@ Customizable – Modular structure for easy updates and scalability.
 
 SEO Ready – Structured content and metadata for better visibility.
 
-🚀 [Live Demo](/)
+🚀 [Live Demo](https://edgardopolo-dev.vercel.app)
 
 👉 Live Portfolio
 
